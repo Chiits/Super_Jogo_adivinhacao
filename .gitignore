@@ -1,0 +1,10 @@
+# Cópia local do repositório clonado dentro da pasta do projeto
+Jogo_adivinhação/
+
+# Sistema operacional / editores
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+.idea/
+.vscode/
